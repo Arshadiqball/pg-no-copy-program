@@ -1,0 +1,5 @@
+{
+  "spec": "load copy invoices",
+  "anchor": "copy invoices",
+  "draft": "copy invoices from stdin"
+}
